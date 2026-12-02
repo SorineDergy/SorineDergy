@@ -1,11 +1,22 @@
-# Hey I am Sorine
-### I am a beginner developer thats currently good with C and Python
-### I also am an Digital artist and animator :3 
-## Tool(s):
-- IDE: VSCode
-- OS: Arch (btw)
-- Version Control Software:SVN- just kidding. its git 
-## My OUTDATED webpage
-- [Github Website](https://TheEpicDragons.github.io/)
+# It is I, Sorine the Dergy 
 
+## RAWR 
 
+### I primarily code in C/C++
+
+### Im also an Artist and an Animator
+
+#
+## Tools I use
+
+### Code:
+Neovim <br>
+VScode <br>
+Git <br>
+Godot Engine
+
+### Art and Animation:
+Clip Stuido 
+#
+ Updated ReadMe soon, after i update me web page :3
+#
