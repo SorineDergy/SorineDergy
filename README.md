@@ -16,7 +16,8 @@ Git <br>
 Godot Engine
 
 ### Art and Animation:
-Clip Stuido 
+Clip Studio <br>
+Krita
 #
  Updated ReadMe soon, after i update me web page :3
 #
